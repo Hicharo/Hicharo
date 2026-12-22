@@ -91,13 +91,13 @@ I'm preparing for the **ISTQB Certified Tester** certification and work across C
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**nuscenes_3d_detection**](https://github.com/Virus-101/nuscenes_3d_detection) | 3D object detection with PointPillars on nuScenes (6 cameras + LiDAR) | PyTorch, LiDAR, CUDA |
+| [**nuscenes_3d_detection**](https://github.com/Hicharo/nuscenes_3d_detection) | 3D object detection with PointPillars on nuScenes (6 cameras + LiDAR) | PyTorch, LiDAR, CUDA |
 | [**YOLO Quality Control**](https://hichamcv.netlify.app/projects/yolo-quality-control) | CI/CD pipeline for production line camera detection | YOLO, Jenkins, Docker |
-| [**V-Hbuild (Forge)**](https://github.com/Virus-101/V-Hbuild) | Describe a device in plain words, a local model designs the enclosure and firmware | FastAPI, Ollama, 3D printing |
-| [**V-trade**](https://github.com/Virus-101/V-trade) | Crypto trading bot with strict walk forward backtests and risk limits | scikit-learn, ccxt |
+| [**V-Hbuild (Forge)**](https://github.com/Hicharo/V-Hbuild) | Describe a device in plain words, a local model designs the enclosure and firmware | FastAPI, Ollama, 3D printing |
+| [**V-trade**](https://github.com/Hicharo/V-trade) | Crypto trading bot with strict walk forward backtests and risk limits | scikit-learn, ccxt |
 | [**Model-V**](https://hichamcv.netlify.app/projects/model-v) | AI agent platform on a locally served, fine tuned Phi-3 Mini | FastAPI, Ollama, Next.js |
-| [**bdd100k_object_detection**](https://github.com/Virus-101/bdd100k_object_detection) · [**cityscapes_segmentation**](https://github.com/Virus-101/cityscapes_segmentation) · [**tusimple_lane_detection**](https://github.com/Virus-101/tusimple_lane_detection) | Driving datasets: detection, segmentation, lane detection | PyTorch, YOLOv8 |
-| [**JobMatch**](https://github.com/Virus-101/JobMatch) | Chrome extension that scores job listings against your CV | Manifest V3, JavaScript |
+| [**bdd100k_object_detection**](https://github.com/Hicharo/bdd100k_object_detection) · [**cityscapes_segmentation**](https://github.com/Hicharo/cityscapes_segmentation) · [**tusimple_lane_detection**](https://github.com/Hicharo/tusimple_lane_detection) | Driving datasets: detection, segmentation, lane detection | PyTorch, YOLOv8 |
+| [**JobMatch**](https://github.com/Hicharo/JobMatch) | Chrome extension that scores job listings against your CV | Manifest V3, JavaScript |
 
 All fourteen are on the [portfolio](https://hichamcv.netlify.app/projects).
 
@@ -107,10 +107,10 @@ All fourteen are on the [portfolio](https://hichamcv.netlify.app/projects).
 
 <div align="center">
 
-<img height="180" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Virus-101&theme=github_dark" />
-<img height="180" alt="Most used languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Virus-101&theme=github_dark" />
+<img height="180" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hicharo&theme=github_dark" />
+<img height="180" alt="Most used languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hicharo&theme=github_dark" />
 
-<img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=Virus-101&theme=github-dark&hide_border=true&background=0d1117&ring=a3e635&fire=a3e635&currStreakLabel=a3e635" />
+<img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=Hicharo&theme=github-dark&hide_border=true&background=0d1117&ring=a3e635&fire=a3e635&currStreakLabel=a3e635" />
 
 </div>
 
